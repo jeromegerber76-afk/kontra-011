@@ -5,8 +5,8 @@
  * Beim Build trägt vite.config.ts alle App-Dateien in PRECACHE ein und setzt einen neuen CACHE-Namen,
  * damit schon der erste Besuch über HTTPS die ganze App offline verfügbar macht.
  */
-const CACHE = 'kontra011-879c259b8d';
-const PRECACHE = ["./","./assets/archivo-latin-ext-wdth-normal-7khWdh9v.woff2","./assets/archivo-latin-wdth-normal-DY7AcnAa.woff2","./assets/archivo-vietnamese-wdth-normal-rJmnGBSt.woff2","./assets/index-B7zrHo8B.js","./assets/index-KhGz8KLN.css","./favicon.svg","./index.html","./media/beispiel-garten.svg"];
+const CACHE = 'kontra011-7932d636f3';
+const PRECACHE = ["./","./assets/archivo-latin-ext-wdth-normal-7khWdh9v.woff2","./assets/archivo-latin-wdth-normal-DY7AcnAa.woff2","./assets/archivo-vietnamese-wdth-normal-rJmnGBSt.woff2","./assets/index-KhGz8KLN.css","./assets/index-iBsYJVZq.js","./favicon.svg","./index.html","./media/beispiel-garten.svg"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
