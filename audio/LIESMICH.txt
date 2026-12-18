@@ -1,0 +1,7 @@
+Optionale eigene Sprachaufnahmen. Dateiname = Nachrichten-ID, z. B.:
+  INTRO.mp3, S01_INTRO.mp3, S01_LOCATION.mp3, S01_SUCCESS.mp3, S02_INTRO.mp3, S02_LOCATION.mp3,
+  S02_SUCCESS.mp3, S03_INTRO.mp3, S03_PARKING.mp3, S03_SUCCESS.mp3, S04_INTRO.mp3, S04_GARDEN.mp3,
+  S04_SUCCESS.mp3, S05_INTRO.mp3, S05_FORWARD.mp3, S05_SUCCESS.mp3, S06_INTRO.mp3, S06_ARRIVAL.mp3,
+  S06_COUNT.mp3, S06_SUCCESS_RETURN.mp3, S07_INTRO.mp3, S07_RULES.mp3, S07_REVEAL.mp3, S07_END.mp3
+In der Spielleitung «Eigene Aufnahmen verwenden» einschalten und «Aufnahmen prüfen» antippen.
+Fehlende Dateien werden automatisch durch die Sprachsynthese ersetzt.

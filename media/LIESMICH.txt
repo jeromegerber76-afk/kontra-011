@@ -1,0 +1,5 @@
+Hier eigene Fotos ablegen (werden beim Build mitkopiert):
+  garten.jpg    – vergrösserter Ausschnitt des Gegenstands im Garten (Station 4)
+  pingpong.jpg  – optionales Vergleichsfoto des Pingpongtischs (Station 5)
+Danach in der Spielleitung unter «Einstellungen» den Pfad eintragen, z. B. media/garten.jpg.
+beispiel-garten.svg wird nur im Testmodus angezeigt und zeigt keinen echten Ort.

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#dfe8d4"/>
+  <path d="M0 360 Q200 320 400 350 T800 340 V520 H0Z" fill="#9dbb7d"/>
+  <circle cx="610" cy="210" r="90" fill="#7fa35e"/>
+  <rect x="600" y="270" width="20" height="110" fill="#7a5a3a"/>
+  <rect x="180" y="250" width="160" height="110" rx="6" fill="#c9a56b" stroke="#6e5530" stroke-width="6"/>
+  <rect x="0" y="0" width="800" height="76" fill="#e8a317"/>
+  <text x="400" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1d1e20">BEISPIELBILD – NUR TESTMODUS</text>
+  <text x="400" y="480" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#1d1e20">Zeigt keinen echten Ort. Eigenes Foto in public/media ablegen.</text>
+</svg>
